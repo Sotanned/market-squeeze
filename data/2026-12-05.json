@@ -1,0 +1,516 @@
+{
+  "fetched_at": "2026-12-05T14:56:37+00:00",
+  "field_count": 29,
+  "fields": {
+    "brent_front_month": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "single source only, not cross-checked",
+      "source_tier": "secondary",
+      "source_url": "USD",
+      "status": "ok",
+      "unit": "USD/bbl",
+      "value": 91.63
+    },
+    "brent_spot": {
+      "as_of": "2026-12-01",
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "EIA Brent spot via FRED series DCOILBRENTEU; official series lags by roughly a week",
+      "source_tier": "primary",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+      "status": "ok",
+      "unit": "USD/bbl",
+      "value": 98.28
+    },
+    "cme_feeder_cattle_front": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "single source only, not cross-checked; last traded price from Yahoo, not the official CME settlement",
+      "source_tier": "secondary",
+      "source_url": "USX",
+      "status": "ok",
+      "unit": "USd/lb",
+      "value": 323.9
+    },
+    "cme_live_cattle_front": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "single source only, not cross-checked; last traded price from Yahoo, not the official CME settlement",
+      "source_tier": "secondary",
+      "source_url": "USX",
+      "status": "ok",
+      "unit": "USd/lb",
+      "value": 221.175
+    },
+    "comex_copper_front_price": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "single source only, not cross-checked",
+      "source_tier": "secondary",
+      "source_url": "USD",
+      "status": "ok",
+      "unit": "USd/lb",
+      "value": 5.6555
+    },
+    "comex_copper_stocks": {
+      "as_of": null,
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "No free machine-readable endpoint verified; CME depository stock reports are Akamai-protected. Check manually or add a licensed CME feed.",
+      "source_tier": "primary",
+      "source_url": "https://www.cmegroup.com/markets/metals/base/copper.html",
+      "status": "unavailable",
+      "unit": "",
+      "value": null
+    },
+    "freight_drybulk_etf": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "dry bulk freight ETF as a proxy for charter rates; NOT a Baltic index, and an equity wrapper carries roll and fee drag",
+      "source_tier": "secondary",
+      "source_url": "USD",
+      "status": "ok",
+      "unit": "USD",
+      "value": 13.93
+    },
+    "freight_tanker_etf": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "tanker freight ETF as a proxy for charter rates; NOT a Baltic index, and an equity wrapper carries roll and fee drag",
+      "source_tier": "secondary",
+      "source_url": "USD",
+      "status": "ok",
+      "unit": "USD",
+      "value": 826.0
+    },
+    "hormuz_daily_transits": {
+      "as_of": "2026-11-29",
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "IMF PortWatch daily transit count; quantified replacement for the news-sourced Hormuz status",
+      "source_tier": "primary",
+      "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=400&orderByFields=date%20DESC&f=json",
+      "status": "ok",
+      "unit": "vessels/day",
+      "value": 3.0
+    },
+    "icco_balance": {
+      "as_of": null,
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "ICCO Quarterly Bulletin of Cocoa Statistics is a paid publication; headline balance appears only in irregular press releases. Check manually.",
+      "source_tier": "primary",
+      "source_url": "https://www.icco.org/statistics/",
+      "status": "unavailable",
+      "unit": "",
+      "value": null
+    },
+    "ice_cocoa_certified_stocks": {
+      "as_of": null,
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "ICE certified stocks publish through an interactive/licensed report with no free unauthenticated endpoint. Check manually.",
+      "source_tier": "primary",
+      "source_url": "https://www.ice.com/report/41",
+      "status": "unavailable",
+      "unit": "",
+      "value": null
+    },
+    "ice_cocoa_front_next_spread": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "CCH27.NYB minus CCK27.NYB; positive = front above next (backwardation)",
+      "source_tier": "secondary",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CCH27.NYB?interval=1d&range=10d | USD",
+      "status": "ok",
+      "unit": "USD/tonne",
+      "value": -54.0
+    },
+    "ice_cocoa_front_price": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:36+00:00",
+      "note": "single source only, not cross-checked",
+      "source_tier": "secondary",
+      "source_url": "USD",
+      "status": "ok",
+      "unit": "USD/tonne",
+      "value": 5305.0
+    },
+    "ice_cocoa_next_price": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:36+00:00",
+      "note": "dated contract symbol CCK27.NYB",
+      "source_tier": "secondary",
+      "source_url": "USD",
+      "status": "ok",
+      "unit": "USD/tonne",
+      "value": 5513.0
+    },
+    "jkm_lng_spot": {
+      "as_of": null,
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "JKM is a proprietary S&P Global Platts assessment with no free spot source. See lng_asia_monthly_index for a free monthly IMF proxy (a different series, not JKM).",
+      "source_tier": "primary",
+      "source_url": "https://www.spglobal.com/commodityinsights/en/our-methodology/price-assessments/lng/jkm-japan-korea-marker-gas-price-assessments",
+      "status": "unavailable",
+      "unit": "",
+      "value": null
+    },
+    "lme_copper_3m": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "Westmetall republication of LME settlements",
+      "source_tier": "secondary",
+      "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+      "status": "ok",
+      "unit": "USD/tonne",
+      "value": 12175.0
+    },
+    "lme_copper_cash": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "Westmetall republication of LME settlements",
+      "source_tier": "secondary",
+      "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+      "status": "ok",
+      "unit": "USD/tonne",
+      "value": 12106.5
+    },
+    "lme_copper_cash_3m_spread": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "positive = cash above 3-month (backwardation, premium for immediate delivery)",
+      "source_tier": "secondary",
+      "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+      "status": "ok",
+      "unit": "USD/tonne",
+      "value": -68.5
+    },
+    "lme_copper_spread_change": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "cash-3M spread moved 168.0 (2026-10-26) -> -68.5 (2026-12-04) across 30 sessions; negative = premium for immediate metal draining",
+      "source_tier": "secondary",
+      "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+      "status": "ok",
+      "unit": "USD/tonne",
+      "value": -236.5
+    },
+    "lme_copper_stocks": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "Westmetall republication of LME stocks",
+      "source_tier": "secondary",
+      "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+      "status": "ok",
+      "unit": "tonnes",
+      "value": 343825.0
+    },
+    "lme_copper_stocks_change": {
+      "as_of": "2026-12-04",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "stocks moved 272,975 (2026-10-26) -> 343,825 (2026-12-04) across 30 sessions",
+      "source_tier": "secondary",
+      "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+      "status": "ok",
+      "unit": "tonnes",
+      "value": 70850.0
+    },
+    "lng_asia_monthly_index": {
+      "as_of": "2026-10-01",
+      "fetched_at": "2026-12-05T14:56:37+00:00",
+      "note": "IMF global price of LNG (Asia) via FRED PNGASJPUSDM; MONTHLY index, not JKM spot, and not a substitute for it",
+      "source_tier": "primary",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PNGASJPUSDM",
+      "status": "ok",
+      "unit": "USD/MMBtu",
+      "value": 28.98
+    },
+    "usda_beef_heifer_retention": {
+      "as_of": "2026-07-24",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "regex extraction from the NASS text release",
+      "source_tier": "primary",
+      "source_url": "https://release.nass.usda.gov/reports/catl0726.txt",
+      "status": "ok",
+      "unit": "million head",
+      "value": 3.8
+    },
+    "usda_cattle_inventory_total": {
+      "as_of": "2026-07-24",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "regex extraction from the NASS text release",
+      "source_tier": "primary",
+      "source_url": "https://release.nass.usda.gov/reports/catl0726.txt",
+      "status": "ok",
+      "unit": "million head",
+      "value": 94.2
+    },
+    "usda_cattle_marketings": {
+      "as_of": "2026-11-20",
+      "fetched_at": "2026-12-05T14:56:36+00:00",
+      "note": "regex extraction from the NASS Cattle on Feed text release",
+      "source_tier": "primary",
+      "source_url": "https://release.nass.usda.gov/reports/cofd1126.txt",
+      "status": "ok",
+      "unit": "million head",
+      "value": 1.62
+    },
+    "usda_cattle_on_feed_report_release_date": {
+      "as_of": "2026-11-20",
+      "fetched_at": "2026-12-05T14:56:36+00:00",
+      "note": "monthly Cattle on Feed released 2026-11-20; placements is the leading flow behind the semi-annual inventory level",
+      "source_tier": "primary",
+      "source_url": "https://release.nass.usda.gov/reports/cofd1126.txt",
+      "status": "ok",
+      "unit": "date",
+      "value": null
+    },
+    "usda_cattle_on_feed_total": {
+      "as_of": "2026-11-20",
+      "fetched_at": "2026-12-05T14:56:36+00:00",
+      "note": "regex extraction from the NASS Cattle on Feed text release",
+      "source_tier": "primary",
+      "source_url": "https://release.nass.usda.gov/reports/cofd1126.txt",
+      "status": "ok",
+      "unit": "million head",
+      "value": 11.6
+    },
+    "usda_cattle_placements": {
+      "as_of": "2026-11-20",
+      "fetched_at": "2026-12-05T14:56:36+00:00",
+      "note": "regex extraction from the NASS Cattle on Feed text release",
+      "source_tier": "primary",
+      "source_url": "https://release.nass.usda.gov/reports/cofd1126.txt",
+      "status": "ok",
+      "unit": "million head",
+      "value": 1.89
+    },
+    "usda_cattle_report_release_date": {
+      "as_of": "2026-07-24",
+      "fetched_at": "2026-12-05T14:56:26+00:00",
+      "note": "latest USDA NASS Cattle report released 2026-07-24; compare against the release date cited in the previous report to decide whether it is new",
+      "source_tier": "primary",
+      "source_url": "https://release.nass.usda.gov/reports/catl0726.txt",
+      "status": "ok",
+      "unit": "date",
+      "value": null
+    }
+  },
+  "run_date": "2026-12-05",
+  "schema_version": 1,
+  "series": {
+    "lme_copper": [
+      {
+        "cash": 12106.5,
+        "date": "2026-12-04",
+        "spread": -68.5,
+        "stocks": 343825.0,
+        "three_month": 12175.0
+      },
+      {
+        "cash": 12276.5,
+        "date": "2026-12-03",
+        "spread": -45.5,
+        "stocks": 347525.0,
+        "three_month": 12322.0
+      },
+      {
+        "cash": 12296.5,
+        "date": "2026-12-02",
+        "spread": -33.5,
+        "stocks": 352375.0,
+        "three_month": 12330.0
+      },
+      {
+        "cash": 12292.0,
+        "date": "2026-12-01",
+        "spread": -18.0,
+        "stocks": 352275.0,
+        "three_month": 12310.0
+      },
+      {
+        "cash": 12177.0,
+        "date": "2026-11-30",
+        "spread": 4.0,
+        "stocks": 346175.0,
+        "three_month": 12173.0
+      },
+      {
+        "cash": 12311.5,
+        "date": "2026-11-27",
+        "spread": -18.5,
+        "stocks": 338325.0,
+        "three_month": 12330.0
+      },
+      {
+        "cash": 11965.0,
+        "date": "2026-11-26",
+        "spread": 5.0,
+        "stocks": 337925.0,
+        "three_month": 11960.0
+      },
+      {
+        "cash": 11703.0,
+        "date": "2026-11-25",
+        "spread": -55.0,
+        "stocks": 336750.0,
+        "three_month": 11758.0
+      },
+      {
+        "cash": 12035.0,
+        "date": "2026-11-24",
+        "spread": -20.0,
+        "stocks": 337825.0,
+        "three_month": 12055.0
+      },
+      {
+        "cash": 12165.0,
+        "date": "2026-11-23",
+        "spread": -5.0,
+        "stocks": 330975.0,
+        "three_month": 12170.0
+      },
+      {
+        "cash": 12230.5,
+        "date": "2026-11-20",
+        "spread": -6.5,
+        "stocks": 332025.0,
+        "three_month": 12237.0
+      },
+      {
+        "cash": 12570.0,
+        "date": "2026-11-19",
+        "spread": 15.0,
+        "stocks": 327525.0,
+        "three_month": 12555.0
+      },
+      {
+        "cash": 12750.0,
+        "date": "2026-11-18",
+        "spread": -23.5,
+        "stocks": 327400.0,
+        "three_month": 12773.5
+      },
+      {
+        "cash": 13225.5,
+        "date": "2026-11-17",
+        "spread": 14.5,
+        "stocks": 327600.0,
+        "three_month": 13211.0
+      },
+      {
+        "cash": 13375.0,
+        "date": "2026-11-16",
+        "spread": 70.0,
+        "stocks": 327475.0,
+        "three_month": 13305.0
+      },
+      {
+        "cash": 13610.0,
+        "date": "2026-11-13",
+        "spread": 65.0,
+        "stocks": 329100.0,
+        "three_month": 13545.0
+      },
+      {
+        "cash": 13712.0,
+        "date": "2026-11-12",
+        "spread": 57.0,
+        "stocks": 328600.0,
+        "three_month": 13655.0
+      },
+      {
+        "cash": 13875.5,
+        "date": "2026-11-11",
+        "spread": 80.5,
+        "stocks": 319675.0,
+        "three_month": 13795.0
+      },
+      {
+        "cash": 13992.0,
+        "date": "2026-11-10",
+        "spread": 162.0,
+        "stocks": 316625.0,
+        "three_month": 13830.0
+      },
+      {
+        "cash": 14030.0,
+        "date": "2026-11-09",
+        "spread": 175.0,
+        "stocks": 317400.0,
+        "three_month": 13855.0
+      },
+      {
+        "cash": 13955.0,
+        "date": "2026-11-06",
+        "spread": 175.0,
+        "stocks": 316675.0,
+        "three_month": 13780.0
+      },
+      {
+        "cash": 14110.0,
+        "date": "2026-11-05",
+        "spread": 80.0,
+        "stocks": 318675.0,
+        "three_month": 14030.0
+      },
+      {
+        "cash": 14201.0,
+        "date": "2026-11-04",
+        "spread": 106.0,
+        "stocks": 312250.0,
+        "three_month": 14095.0
+      },
+      {
+        "cash": 14110.5,
+        "date": "2026-11-03",
+        "spread": 109.5,
+        "stocks": 309650.0,
+        "three_month": 14001.0
+      },
+      {
+        "cash": 14380.0,
+        "date": "2026-11-02",
+        "spread": 138.0,
+        "stocks": 293775.0,
+        "three_month": 14242.0
+      },
+      {
+        "cash": 14449.0,
+        "date": "2026-10-30",
+        "spread": 199.0,
+        "stocks": 274000.0,
+        "three_month": 14250.0
+      },
+      {
+        "cash": 14560.0,
+        "date": "2026-10-29",
+        "spread": 210.0,
+        "stocks": 272200.0,
+        "three_month": 14350.0
+      },
+      {
+        "cash": 14675.5,
+        "date": "2026-10-28",
+        "spread": 191.5,
+        "stocks": 271450.0,
+        "three_month": 14484.0
+      },
+      {
+        "cash": 14625.0,
+        "date": "2026-10-27",
+        "spread": 190.0,
+        "stocks": 272725.0,
+        "three_month": 14435.0
+      },
+      {
+        "cash": 14500.0,
+        "date": "2026-10-26",
+        "spread": 168.0,
+        "stocks": 272975.0,
+        "three_month": 14332.0
+      }
+    ]
+  },
+  "status_counts": {
+    "ok": 25,
+    "unavailable": 4
+  }
+}
